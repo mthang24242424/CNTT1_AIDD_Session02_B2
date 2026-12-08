@@ -2,8 +2,8 @@
 
 Mức AI thực tế: Codex đã hỗ trợ phân tích diff và sửa mã theo yêu cầu của người học. Đề gốc ghi phần này là AI-0; nhật ký nêu rõ cách làm thực tế.
 
-- Họ tên: Chưa cung cấp
-- Lớp: Chưa cung cấp
+- Họ tên: Nguyễn Mạnh Thắng
+- Lớp: CNTT1
 - Test trước khi sửa (`node ../chay_test.js`): `# tests 28`, `# pass 21`, `# fail 7`
 - Test sau khi sửa (`node ../chay_test.js`): `# tests 28`, `# pass 28`, `# fail 0`
 
