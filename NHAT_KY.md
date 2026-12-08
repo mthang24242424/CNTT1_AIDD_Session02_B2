@@ -1,6 +1,6 @@
 # Nhật ký chỗ hỏng: app Todo làm bằng vibe coding
 
-Mức AI: AI-2 (bài được hoàn thiện thủ công trong workspace; không có phiên Claude Code).
+Mức AI thực tế: AI hỗ trợ qua Codex; không có phiên Claude Code.
 
 - Họ tên: (bổ sung)
 - Lớp: (bổ sung)
@@ -10,7 +10,7 @@ Mức AI: AI-2 (bài được hoàn thiện thủ công trong workspace; không 
 
 ## 1. Nhật ký
 
-Ghi nhận trung thực các kiểm tra đã chạy trong workspace. Không có dữ liệu về kết quả ngay sau agent vì không có agent thực hiện các lượt này.
+Ghi nhận trung thực các kiểm tra đã chạy trong workspace. Quy trình bốn lượt Claude Code không được thực hiện riêng; kết quả test ngay sau Claude Code vì vậy không có.
 
 | Lần giao việc | Điều thấy | Bằng chứng: lệnh và kết quả | Xử lý |
 |---|---|---|---|
@@ -32,3 +32,7 @@ Bản triển khai được viết thủ công, không có lượt gửi agent; 
 
 
 Ghi chú lịch sử: các chức năng rename, --due và delete được triển khai thủ công cùng bản đầu; các commit Lần 1–3 dưới đây ghi nhận lần xác minh và cập nhật nhật ký, không phải thay đổi mã theo từng câu lệnh của agent.
+
+Kết quả cuối: 
+ode ../starter/kiem_thu/chay.js 3 cho # pass 25, # tests 25, # fail 0. Không có lần quay lui; chưa có số liệu agent để đối chiếu.
+
