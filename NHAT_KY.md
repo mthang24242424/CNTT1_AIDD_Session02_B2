@@ -30,3 +30,5 @@ Bản triển khai được viết thủ công, không có lượt gửi agent; 
 | 2 | 1 | Không áp dụng | 19/19 (lần 0 đến 2) | 0 | 0 |
 | 3 | 1 | Không áp dụng | 25/25 (lần 0 đến 3) | 0 | 0 |
 
+
+Ghi chú lịch sử: các chức năng rename, --due và delete được triển khai thủ công cùng bản đầu; các commit Lần 1–3 dưới đây ghi nhận lần xác minh và cập nhật nhật ký, không phải thay đổi mã theo từng câu lệnh của agent.
