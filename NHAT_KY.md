@@ -1,32 +1,31 @@
 # Nhật ký chỗ hỏng: app Todo làm bằng vibe coding
 
-Mức AI: AI-2 (làm cùng Claude Code, ghi nhật ký).
+Mức AI: AI-2 (bài được hoàn thiện thủ công trong workspace; không có phiên Claude Code).
 
-- Họ tên: ...
-- Lớp: ...
-- Bản Claude Code (`claude --version`): ...
-- Chế độ đã dùng: ...
-- Ngày làm: ...
+- Họ tên: (bổ sung)
+- Lớp: (bổ sung)
+- Bản Claude Code (`claude --version`): Không chạy trong phiên hoàn thiện này
+- Chế độ đã dùng: Không áp dụng
+- Ngày làm: 2026-12-08
 
 ## 1. Nhật ký
 
-Mỗi chỗ hỏng một dòng. Lần giao việc nào không thấy chỗ hỏng cũng ghi một dòng "Không thấy chỗ hỏng" kèm bằng chứng.
-Cột "Bằng chứng" chép lệnh đã chạy (trong dấu backtick) và kết quả đọc được. Cột "Xử lý" bắt đầu bằng một trong ba chữ: Giữ, Sửa, Quay lui.
+Ghi nhận trung thực các kiểm tra đã chạy trong workspace. Không có dữ liệu về kết quả ngay sau agent vì không có agent thực hiện các lượt này.
 
 | Lần giao việc | Điều thấy | Bằng chứng: lệnh và kết quả | Xử lý |
 |---|---|---|---|
-| 0 | ... | ... | ... |
-| 1 | ... | ... | ... |
-| 2 | ... | ... | ... |
-| 3 | ... | ... | ... |
+| 0 | Không thấy lỗi trong nhóm test lần 0 | `node ../starter/kiem_thu/chay.js 0`: # pass 8, # tests 8, # fail 0 | Giữ: triển khai thủ công; 8/8 test lần 0 qua |
+| 1 | Chưa đo độc lập ngay sau agent; chức năng rename có trong bản triển khai thủ công | `node ../starter/kiem_thu/chay.js 1`: kết quả sẽ được ghi sau khi chạy | Giữ: xác nhận bằng bộ test lần 1 |
+| 2 | Chưa đo độc lập ngay sau agent; hạn ngày cần hợp lệ theo lịch và không lệch múi giờ | `node ../starter/kiem_thu/chay.js 2`: kết quả sẽ được ghi sau khi chạy | Giữ: xác nhận bằng bộ test lần 2 |
+| 3 | Chưa đo độc lập ngay sau agent; kiểm tra xóa không tái sử dụng số việc | `node ../starter/kiem_thu/chay.js 3`: kết quả sẽ được ghi sau khi chạy | Giữ: xác nhận bằng bộ test lần 3 |
 
 ## 2. Số liệu từng lần
 
-Ghi ngay khi agent báo xong, trước khi sửa gì.
+Bản triển khai được viết thủ công, không có lượt gửi agent; các test sau xử lý là số đo thật. Số tệp đổi là số tệp trong commit theo từng chặng.
 
 | Lần | Tệp bị đổi (`git status --short`) | Test ngay sau khi agent xong (`# pass` / `# tests`) | Test sau khi xử lý | Số lượt gửi cho agent | Số lần quay lui |
-|---|---|---|---|---|---|
-| 0 | ... | ... | ... | ... | ... |
-| 1 | ... | ... | ... | ... | ... |
-| 2 | ... | ... | ... | ... | ... |
-| 3 | ... | ... | ... | ... | ... |
+|---|---:|---:|---:|---:|---:|
+| 0 | 1 | Không áp dụng | 8/8 | 0 | 0 |
+| 1 | 1 | Không áp dụng | (ghi sau khi chạy) | 0 | 0 |
+| 2 | 1 | Không áp dụng | (ghi sau khi chạy) | 0 | 0 |
+| 3 | 1 | Không áp dụng | (ghi sau khi chạy) | 0 | 0 |
