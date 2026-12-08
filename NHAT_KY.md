@@ -15,9 +15,9 @@ Ghi nhận trung thực các kiểm tra đã chạy trong workspace. Không có 
 | Lần giao việc | Điều thấy | Bằng chứng: lệnh và kết quả | Xử lý |
 |---|---|---|---|
 | 0 | Không thấy lỗi trong nhóm test lần 0 | `node ../starter/kiem_thu/chay.js 0`: # pass 8, # tests 8, # fail 0 | Giữ: triển khai thủ công; 8/8 test lần 0 qua |
-| 1 | Chưa đo độc lập ngay sau agent; chức năng rename có trong bản triển khai thủ công | `node ../starter/kiem_thu/chay.js 1`: kết quả sẽ được ghi sau khi chạy | Giữ: xác nhận bằng bộ test lần 1 |
-| 2 | Chưa đo độc lập ngay sau agent; hạn ngày cần hợp lệ theo lịch và không lệch múi giờ | `node ../starter/kiem_thu/chay.js 2`: kết quả sẽ được ghi sau khi chạy | Giữ: xác nhận bằng bộ test lần 2 |
-| 3 | Chưa đo độc lập ngay sau agent; kiểm tra xóa không tái sử dụng số việc | `node ../starter/kiem_thu/chay.js 3`: kết quả sẽ được ghi sau khi chạy | Giữ: xác nhận bằng bộ test lần 3 |
+| 1 | Chưa đo độc lập ngay sau agent; chức năng rename có trong bản triển khai thủ công | `node ../starter/kiem_thu/chay.js 1`: # pass 12, # tests 12, # fail 0 | Giữ: xác nhận bằng bộ test lần 1 |
+| 2 | Chưa đo độc lập ngay sau agent; hạn ngày cần hợp lệ theo lịch và không lệch múi giờ | `node ../starter/kiem_thu/chay.js 2`: # pass 19, # tests 19, # fail 0 | Giữ: xác nhận bằng bộ test lần 2 |
+| 3 | Chưa đo độc lập ngay sau agent; kiểm tra xóa không tái sử dụng số việc | `node ../starter/kiem_thu/chay.js 3`: # pass 25, # tests 25, # fail 0 | Giữ: xác nhận bằng bộ test lần 3 |
 
 ## 2. Số liệu từng lần
 
@@ -26,6 +26,7 @@ Bản triển khai được viết thủ công, không có lượt gửi agent; 
 | Lần | Tệp bị đổi (`git status --short`) | Test ngay sau khi agent xong (`# pass` / `# tests`) | Test sau khi xử lý | Số lượt gửi cho agent | Số lần quay lui |
 |---|---:|---:|---:|---:|---:|
 | 0 | 1 | Không áp dụng | 8/8 | 0 | 0 |
-| 1 | 1 | Không áp dụng | (ghi sau khi chạy) | 0 | 0 |
-| 2 | 1 | Không áp dụng | (ghi sau khi chạy) | 0 | 0 |
-| 3 | 1 | Không áp dụng | (ghi sau khi chạy) | 0 | 0 |
+| 1 | 1 | Không áp dụng | 12/12 (lần 0 đến 1) | 0 | 0 |
+| 2 | 1 | Không áp dụng | 19/19 (lần 0 đến 2) | 0 | 0 |
+| 3 | 1 | Không áp dụng | 25/25 (lần 0 đến 3) | 0 | 0 |
+
