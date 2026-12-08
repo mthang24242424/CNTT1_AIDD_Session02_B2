@@ -2,8 +2,8 @@
 
 Mức AI thực tế: AI hỗ trợ qua Codex; không có phiên Claude Code.
 
-- Họ tên: (bổ sung)
-- Lớp: (bổ sung)
+- Họ tên: Nguyễn Mạnh Thắng
+- Lớp: CNTT1
 - Bản Claude Code (`claude --version`): Không chạy trong phiên hoàn thiện này
 - Chế độ đã dùng: Không áp dụng
 - Ngày làm: 2026-12-08
@@ -33,6 +33,5 @@ Bản triển khai được viết thủ công, không có lượt gửi agent; 
 
 Ghi chú lịch sử: các chức năng rename, --due và delete được triển khai thủ công cùng bản đầu; các commit Lần 1–3 dưới đây ghi nhận lần xác minh và cập nhật nhật ký, không phải thay đổi mã theo từng câu lệnh của agent.
 
-Kết quả cuối: 
-ode ../starter/kiem_thu/chay.js 3 cho # pass 25, # tests 25, # fail 0. Không có lần quay lui; chưa có số liệu agent để đối chiếu.
+Kết quả cuối: `node ../starter/kiem_thu/chay.js 3` cho # pass 25, # tests 25, # fail 0. Không có lần quay lui; chưa có số liệu agent để đối chiếu.
 
